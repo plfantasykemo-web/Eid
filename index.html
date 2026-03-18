@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>عيدكم مبارك</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0033cc;
+}
+
+h1 {
+    color: #66a3ff;
+    font-size: 80px;
+    font-family: 'Amiri', serif;
+    text-align: center;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #66a3ff,
+                     0 0 20px #66a3ff,
+                     0 0 30px #66a3ff;
+    }
+    to {
+        text-shadow: 0 0 20px white,
+                     0 0 30px white,
+                     0 0 40px white;
+    }
+}
+
+button {
+    position: absolute;
+    bottom: 50px;
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>عيدكم مبارك</h1>
+
+<button onclick="playSound()">اضغط لتشغيل التكبيرات 🔊</button>
+
+<audio id="takbeer" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=arabic-chant-110624.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playSound() {
+    document.getElementById("takbeer").play();
+}
+</script>
+
+</body>
+</html>
